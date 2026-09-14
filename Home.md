@@ -2,7 +2,7 @@
 
 ![Boluobao — Redraw words, images, and data as warm visual stories](https://raw.githubusercontent.com/xiaomiaode001/boluobao/main/docs/showcase/boluobao-hero-16x9.webp)
 
-**把文字、图片与数据，重新画成有温度的视觉故事。**  
+**把文字、图片与数据，重新画成有温度的视觉故事。**<br>
 **Redraw words, images, and data as warm visual stories.**
 
 Boluobao 是一个兼容 Codex 与 Claude Code 的可调用视觉 Skill。它会先理解内容与叙事，再规划配图、封面、手写便签、图片重构、食物与场景、人物近景，以及轻量图表和表格。
